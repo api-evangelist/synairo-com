@@ -1,4 +1,4 @@
-# AutoPay
+# Synairo
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,126 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-AutoPay is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://synairo.com/
+Synairo is a Warsaw‑based consultancy that designs and builds Salesforce architecture, enterprise integrations, and document‑intelligence solutions for client organizations. The two senior engineers also develop and operate their own software product, DocSolved.ai, which provides document extraction and structured data output for automation workflows.
+
+**Areas:** Salesforce architecture · Enterprise integrations · Document intelligence · Consultancy · Software product
+
+## Synairo on APIs.io
+
+Everything profiled for Synairo is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/synairo-com/](https://apis.io/providers/synairo-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (13)
+
+- [Synairo AutoPay Agent Toolkit API](https://apis.io/apis/synairo-com/synairo-com-autopay-agent-toolkit-api/) — Synchronous pay-per-call tools. Fetch is the flagship.
+- [Synairo Balance API](https://apis.io/apis/synairo-com/synairo-com-balance-api/) — The Balance API from Synairo, for balance.
+- [Synairo Credits API](https://apis.io/apis/synairo-com/synairo-com-credits-api/) — The Credits API from Synairo, for credits.
+- [Synairo Dashboard API](https://apis.io/apis/synairo-com/synairo-com-dashboard-api/) — The Dashboard API from Synairo, for dashboard.
+- [Synairo Deep tasks API](https://apis.io/apis/synairo-com/synairo-com-deep-tasks-api/) — Async research. Deep task, 10–20 min.
+- [Synairo Extract API](https://apis.io/apis/synairo-com/synairo-com-extract-api/) — The Extract API from Synairo, for extract.
+- [Synairo Jobs API](https://apis.io/apis/synairo-com/synairo-com-jobs-api/) — The Jobs API from Synairo, for jobs.
+- [Synairo MCP API](https://apis.io/apis/synairo-com/synairo-com-mcp-api/) — The Mcp API from Synairo, for mcp.
+- [Synairo Openapi.yaml API](https://apis.io/apis/synairo-com/synairo-com-openapi-yaml-api/) — The Openapi.yaml API from Synairo, for openapi.yaml.
+- [Synairo PDF API](https://apis.io/apis/synairo-com/synairo-com-pdf-api/) — The Pdf API from Synairo, for pdf.
+- [Synairo Screen API](https://apis.io/apis/synairo-com/synairo-com-screen-api/) — The Screen API from Synairo, for screen.
+- [Synairo Search API](https://apis.io/apis/synairo-com/synairo-com-search-api/) — The Search API from Synairo, for search.
+- [Synairo .well Known API](https://apis.io/apis/synairo-com/synairo-com-well-known-api/) — The .well Known API from Synairo, for .well known.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Synairo Agentic Access](https://apis.io/agentic-access/synairo-com/synairo-com-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Synairo API Rules](https://apis.io/rules/synairo-com/synairo-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Synairo Authentication](https://apis.io/security/synairo-com/synairo-com-authentication/)
+- [Synairo Domain Security](https://apis.io/security/synairo-com/synairo-com-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://synairo.com/)
+- [GitHub](https://github.com/michalTargiel91)
+- [Status](https://api.synairo.com/status)
+
+## API Evangelist rating
+
+**Kin Score 39.2** — thin · rubric 0.45.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.3 |
+| Contract quality | 54.0 |
+| Contract governance | 79.1 |
+| Operational transparency | 28.6 |
+| Developer ergonomics | 17.9 |
+| Access clarity | 0.0 |
+
+**Agent readiness 46.5** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | documented (partial credit) |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | yes |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | full |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+
+**Regulatory alignment 19.1** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/synairo-com/](https://apis.io/providers/synairo-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Synairo: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/synairo-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
